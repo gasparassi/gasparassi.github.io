@@ -92,10 +92,25 @@ Meu trabalho é orientado por **código limpo, princípios SOLID e segurança**,
 
 ## Projetos em destaque
 
-### AuraLoc — Gestão de imóveis (SaaS multi-tenant)
-Plataforma para administração de imóveis de locação por temporada e mensal. Cada cliente opera em ambiente isolado, com banco SQLite e cache Redis dedicados. Oferece dashboard financeiro com receita, despesas, ROI e payback, além de alertas de vencimento de IPTU, condomínio e garantias.
+### [Clinitran Exames v2](https://github.com/gasparassi/clinitran_v2) · [demo](https://gasparassi.github.io/clinitran_v2/)
+Site institucional de clínica de trânsito com 6 páginas, simulador "Qual exame eu preciso?", filtro e busca de serviços e FAQ. Versão em Laravel com painel administrativo para o cliente editar cores, textos, slides, serviços e FAQ. Trabalho final do Módulo I da pós-graduação (IFSULDEMINAS).
 
-`Laravel` `Redis` `SQLite` `Bootstrap 5` `Chart.js` `Docker` `GitHub Actions`
+`Laravel 13` `Filament 5` `Blade` `SQLite` `Bootstrap 5.3` `JavaScript`
+
+### AuraLoc — Gestão de imóveis (SaaS multi-tenant)
+Plataforma para gestão de imóveis por temporada e mensal, com tenant por subdomínio e isolamento por `tenant_id` com chaves estrangeiras compostas. Proprietários, receitas e despesas com rateio por período, reformas, prestadores, inventário e documentos. Dashboard financeiro, alertas de vencimento (IPTU, condomínio, garantias) e relatórios de faturamento × meta e ROI em PDF e Excel.
+
+`Laravel 12` `PHP 8.4` `MySQL 8.4` `Redis` `S3` `Blade` `Bootstrap 5` `Chart.js` `Vite` `Docker` `PHPUnit` `PHPStan` `GitHub Actions`
+
+### [Clinitran Exames](https://github.com/gasparassi/clinitran) · [demo](https://gasparassi.github.io/clinitran/)
+Primeira versão do site, com formulário de contato persistido e área administrativa; deploy estático automatizado no GitHub Pages.
+
+`PHP 8.2` `PDO/SQLite` `Composer (PSR-4)` `phpdotenv` `Bootstrap 5.3` `JavaScript` `Pint` `GitHub Actions`
+
+### [ToDo App](https://github.com/gasparassi/todo-app)
+Ambiente cliente/servidor orquestrado com Docker Compose: proxy reverso Nginx, API REST em PHP-FPM e banco MySQL.
+
+`Docker Compose` `Nginx` `PHP 8.5 (FPM, PDO)` `MySQL 8` `JavaScript` `Bootstrap`
 
 ### Real-time Chat
 Aplicação de mensagens instantâneas baseada em WebSockets, com broadcasting de eventos e atualização em tempo real da interface.
@@ -116,6 +131,11 @@ Estrutura base para painéis administrativos em arquitetura SPA, com gerenciamen
 Serviço independente e conteinerizado para consulta e gestão de endereços, projetado para ser consumido por outras aplicações.
 
 `Laravel` `Docker` `Nginx` `MySQL`
+
+### Vehicles Tracking
+Sistema de rastreamento e gestão de veículos.
+
+`Laravel` `MySQL`
 
 ### Painéis administrativos com Filament
 Painéis de gestão completos com CRUDs, filtros, relatórios e controle de permissões.
