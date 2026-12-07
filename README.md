@@ -57,15 +57,18 @@ Meu trabalho é orientado por **código limpo, princípios SOLID e segurança**,
 <img src="https://skillicons.dev/icons?i=php,js,ts,python,dart,html,css&theme=light" alt="Linguagens" />
 
 <p><b>Frameworks e bibliotecas</b></p>
-<img src="https://skillicons.dev/icons?i=laravel,vue,angular,react,nodejs,flutter,bootstrap,tailwind&theme=light" alt="Frameworks" />
+<img src="https://skillicons.dev/icons?i=laravel,vue,angular,react,nodejs,flutter,bootstrap,tailwind,vite&theme=light" alt="Frameworks" />
 
 <p>
 <img src="https://img.shields.io/badge/Filament-FDAE4B?style=flat-square&logo=laravel&logoColor=white" alt="Filament" />
 <img src="https://img.shields.io/badge/Livewire-FB70A9?style=flat-square&logo=livewire&logoColor=white" alt="Livewire" />
+<img src="https://img.shields.io/badge/Blade-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Blade" />
+<img src="https://img.shields.io/badge/Laravel%20Reverb-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel Reverb" />
 <img src="https://img.shields.io/badge/Pinia-FFD859?style=flat-square&logo=vue.js&logoColor=black" alt="Pinia" />
 <img src="https://img.shields.io/badge/Pest-F472B6?style=flat-square&logo=php&logoColor=white" alt="Pest" />
 <img src="https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat-square&logo=php&logoColor=white" alt="PHPUnit" />
 <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js" />
+<img src="https://img.shields.io/badge/PASETO-1f2937?style=flat-square&logoColor=white" alt="PASETO" />
 </p>
 
 <p><b>Bancos de dados e cache</b></p>
@@ -73,6 +76,15 @@ Meu trabalho é orientado por **código limpo, princípios SOLID e segurança**,
 
 <p><b>DevOps e ferramentas</b></p>
 <img src="https://skillicons.dev/icons?i=docker,nginx,linux,git,github,githubactions,vscode&theme=light" alt="DevOps" />
+
+<p>
+<img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose" />
+<img src="https://img.shields.io/badge/Amazon%20S3-569A31?style=flat-square&logo=amazons3&logoColor=white" alt="Amazon S3" />
+<img src="https://img.shields.io/badge/Composer-885630?style=flat-square&logo=composer&logoColor=white" alt="Composer" />
+<img src="https://img.shields.io/badge/PHPStan-1f2937?style=flat-square&logo=php&logoColor=white" alt="PHPStan" />
+<img src="https://img.shields.io/badge/Laravel%20Pint-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel Pint" />
+<img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages" />
+</p>
 
 </div>
 
