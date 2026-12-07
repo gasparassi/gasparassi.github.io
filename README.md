@@ -162,8 +162,9 @@ _ano – ano_
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gasparassi&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gasparassi&layout=compact&theme=default&hide_border=true&langs_count=8&locale=pt-br" alt="Linguagens mais usadas" />
+<img width="100%" src="https://raw.githubusercontent.com/gasparassi/gasparassi/main/profile-summary-card-output/github/0-profile-details.svg" alt="Contribuições no GitHub" />
+<img width="49%" src="https://raw.githubusercontent.com/gasparassi/gasparassi/main/profile-summary-card-output/github/3-stats.svg" alt="Estatísticas do GitHub" />
+<img width="49%" src="https://raw.githubusercontent.com/gasparassi/gasparassi/main/profile-summary-card-output/github/2-most-commit-language.svg" alt="Linguagens mais usadas" />
 
 </div>
 
