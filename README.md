@@ -27,7 +27,7 @@ Meu trabalho é orientado por **código limpo, princípios SOLID e segurança**,
 ### Arquitetura e desenvolvimento back-end
 
 - Projeto e desenvolvimento de **APIs RESTful** e **microsserviços** desacoplados
-- **Arquitetura multi-tenant** com isolamento de banco de dados e cache por cliente
+- **Arquitetura multi-tenant** com isolamento por `tenant_id`, cache e filas por cliente
 - **Autenticação e autorização**: Laravel Sanctum, PASETO, policies e controle de acesso por perfil
 - **Processamento assíncrono** com filas, jobs e monitoramento via Laravel Horizon
 - **Comunicação em tempo real** com WebSockets utilizando Laravel Reverb
