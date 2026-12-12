@@ -92,7 +92,7 @@ Meu trabalho é orientado por **código limpo, princípios SOLID e segurança**,
 
 ## Projetos em destaque
 
-### [Clinitran Exames v2](https://github.com/gasparassi/clinitran_v2) · [demo](https://gasparassi.github.io/clinitran_v2/)
+### Clinitran Exames v2
 Site institucional de clínica de trânsito com 6 páginas, simulador "Qual exame eu preciso?", filtro e busca de serviços e FAQ. Versão em Laravel com painel administrativo para o cliente editar cores, textos, slides, serviços e FAQ. Trabalho final do Módulo I da pós-graduação (IFSULDEMINAS).
 
 `Laravel 13` `Filament 5` `Blade` `SQLite` `Bootstrap 5.3` `JavaScript`
