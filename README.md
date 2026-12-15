@@ -36,7 +36,7 @@ Meu trabalho é orientado por **código limpo, princípios SOLID e segurança**,
 ### Qualidade de software
 
 - Design Patterns, **Repository** e **Service Layer**, injeção de dependências
-- Testes automatizados com **PHPUnit** e **Pest**
+- Testes automatizados com **PHPUnit**
 - Análise estática com **PHPStan** e padronização com **Laravel Pint** (PSR-12)
 - Revisão de código com foco em segurança, performance e manutenibilidade
 
@@ -65,7 +65,6 @@ Meu trabalho é orientado por **código limpo, princípios SOLID e segurança**,
 <img src="https://img.shields.io/badge/Blade-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Blade" />
 <img src="https://img.shields.io/badge/Laravel%20Reverb-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel Reverb" />
 <img src="https://img.shields.io/badge/Pinia-FFD859?style=flat-square&logo=vue.js&logoColor=black" alt="Pinia" />
-<img src="https://img.shields.io/badge/Pest-F472B6?style=flat-square&logo=php&logoColor=white" alt="Pest" />
 <img src="https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat-square&logo=php&logoColor=white" alt="PHPUnit" />
 <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js" />
 <img src="https://img.shields.io/badge/PASETO-1f2937?style=flat-square&logoColor=white" alt="PASETO" />
