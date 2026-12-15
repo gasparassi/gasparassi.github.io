@@ -61,7 +61,6 @@ Meu trabalho é orientado por **código limpo, princípios SOLID e segurança**,
 
 <p>
 <img src="https://img.shields.io/badge/Filament-FDAE4B?style=flat-square&logo=laravel&logoColor=white" alt="Filament" />
-<img src="https://img.shields.io/badge/Livewire-FB70A9?style=flat-square&logo=livewire&logoColor=white" alt="Livewire" />
 <img src="https://img.shields.io/badge/Blade-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Blade" />
 <img src="https://img.shields.io/badge/Laravel%20Reverb-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel Reverb" />
 <img src="https://img.shields.io/badge/Pinia-FFD859?style=flat-square&logo=vue.js&logoColor=black" alt="Pinia" />
@@ -139,7 +138,7 @@ Sistema de rastreamento e gestão de veículos.
 ### Painéis administrativos com Filament
 Painéis de gestão completos com CRUDs, filtros, relatórios e controle de permissões.
 
-`Laravel` `Filament` `Livewire` `Tailwind CSS`
+`Laravel` `Filament` `Tailwind CSS`
 
 ---
 
