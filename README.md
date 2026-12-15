@@ -54,10 +54,10 @@ Meu trabalho é orientado por **código limpo, princípios SOLID e segurança**,
 <div align="center">
 
 <p><b>Linguagens</b></p>
-<img src="https://skillicons.dev/icons?i=php,js,ts,python,dart,html,css&theme=light" alt="Linguagens" />
+<img src="https://skillicons.dev/icons?i=php,js,ts,python,html,css&theme=light" alt="Linguagens" />
 
 <p><b>Frameworks e bibliotecas</b></p>
-<img src="https://skillicons.dev/icons?i=laravel,vue,angular,react,nodejs,flutter,bootstrap,tailwind,vite&theme=light" alt="Frameworks" />
+<img src="https://skillicons.dev/icons?i=laravel,vue,angular,nodejs,bootstrap,tailwind,vite&theme=light" alt="Frameworks" />
 
 <p>
 <img src="https://img.shields.io/badge/Filament-FDAE4B?style=flat-square&logo=laravel&logoColor=white" alt="Filament" />
