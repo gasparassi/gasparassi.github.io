@@ -54,12 +54,12 @@ Meu trabalho é orientado por **código limpo, princípios SOLID e segurança**,
 <div align="center">
 
 <p><b>Linguagens</b></p>
-<img src="assets/languages.svg" alt="Linguagens" />
+<p><img src="assets/languages.svg" alt="Linguagens" /></p>
 
 <p><b>Frameworks e bibliotecas</b></p>
-<img src="https://skillicons.dev/icons?i=laravel,vue,angular,nodejs,bootstrap,tailwind,vite&theme=light" alt="Frameworks" />
-
 <p>
+<img src="https://skillicons.dev/icons?i=laravel,vue,angular,nodejs,bootstrap,tailwind,vite&theme=light" alt="Frameworks" />
+<br/>
 <img src="https://img.shields.io/badge/Filament-FDAE4B?style=flat-square&logo=laravel&logoColor=white" alt="Filament" />
 <img src="https://img.shields.io/badge/Blade-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Blade" />
 <img src="https://img.shields.io/badge/Laravel%20Reverb-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel Reverb" />
@@ -70,12 +70,12 @@ Meu trabalho é orientado por **código limpo, princípios SOLID e segurança**,
 </p>
 
 <p><b>Bancos de dados e cache</b></p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis&theme=light" alt="Bancos de dados" />
+<p><img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis&theme=light" alt="Bancos de dados" /></p>
 
 <p><b>DevOps e ferramentas</b></p>
-<img src="https://skillicons.dev/icons?i=docker,nginx,linux,git,github,githubactions,vscode&theme=light" alt="DevOps" />
-
 <p>
+<img src="https://skillicons.dev/icons?i=docker,nginx,linux,git,github,githubactions,vscode&theme=light" alt="DevOps" />
+<br/>
 <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose" />
 <img src="https://img.shields.io/badge/Amazon%20S3-569A31?style=flat-square&logo=amazons3&logoColor=white" alt="Amazon S3" />
 <img src="https://img.shields.io/badge/Composer-885630?style=flat-square&logo=composer&logoColor=white" alt="Composer" />
