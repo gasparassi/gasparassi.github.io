@@ -54,7 +54,7 @@ Meu trabalho é orientado por **código limpo, princípios SOLID e segurança**,
 <div align="center">
 
 <p><b>Linguagens</b></p>
-<img src="https://skillicons.dev/icons?i=php,js,ts,html,css&theme=light" alt="Linguagens" />
+<img src="assets/languages.svg" alt="Linguagens" />
 
 <p><b>Frameworks e bibliotecas</b></p>
 <img src="https://skillicons.dev/icons?i=laravel,vue,angular,nodejs,bootstrap,tailwind,vite&theme=light" alt="Frameworks" />
